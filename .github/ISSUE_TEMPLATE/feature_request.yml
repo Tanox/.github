@@ -1,0 +1,26 @@
+name: Feature request
+about: 提一个新功能或改进建议
+labels: [enhancement]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: 针对哪个仓库
+      placeholder: 如 Tanox/NoteCascade
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你遇到的真实场景
+      description: 描述具体使用场景，而不是“希望支持 X”
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的方案
+  - type: textarea
+    id: alt
+    attributes:
+      label: 考虑过的替代方案
